@@ -51,3 +51,4 @@ function renderData(item) {
 
 
 const name = "Ozodbek";
+console.log("hello Hasan");
