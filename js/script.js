@@ -48,3 +48,6 @@ function renderData(item) {
 // }
 
 // getData()
+
+
+const name = "Ozodbek";
